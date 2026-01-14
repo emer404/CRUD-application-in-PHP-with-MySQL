@@ -1,0 +1,15 @@
+id: 1
+Nombre_usuario Emer
+Apellido_usuario perez
+Contrasena_usuario 
+--------------------------------------
+id: 5
+Nombre_usuario Emerson
+Apellido_usuario Bolaño
+Contrasena_usuario 
+--------------------------------------
+id: 5
+Nombre_usuario Emerson
+Apellido_usuario Bolaño
+Contrasena_usuario $2y$10$8uJbSRVfckYNaY1yamLBaeV548VkynSGYQxg2HCkaDdET21E5YfFO
+--------------------------------------
